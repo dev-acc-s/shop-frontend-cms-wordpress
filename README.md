@@ -23,6 +23,9 @@ A modern, responsive frontend built with HTML5, CSS3, and JavaScript, designed f
   <tr>
     <td><img src="demo-files/image-001.png" width="100%"></td>
   </tr>
+</table>
+<table>
+
   <tr>
     <td><img src="demo-files/image-002.png" width="70%"></td>
     <td><img src="demo-files/image-003.png" width="30%"></td>
