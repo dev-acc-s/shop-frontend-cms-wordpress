@@ -47,6 +47,9 @@ Open \`index.html\` in your browser or use a local development server .
 - [ ] WordPress theme integration
 - [ ] Dynamic CMS content
 
+## Demo
+https://dev-acc-s.github.io/shop-frontend-cms-wordpress/
+
 ## License
 
 MIT
