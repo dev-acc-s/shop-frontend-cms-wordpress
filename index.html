@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SHOPPERS — Online Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-container">
+    <a class="logo" href="index.html" aria-label="SHOPPERS home">SHOPPERS</a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="index.html">Home</a>
+      <a class="nav-link" href="shop.html">Shop</a>
+
+      <div class="nav-mega-wrap">
+        <button class="nav-link mega-trigger" type="button" aria-expanded="false">
+          Categories <span>⌄</span>
+        </button>
+
+        <div class="mega-menu">
+          <div class="mega-inner">
+            <div class="mega-heading">
+              <div>
+                <span class="eyebrow">EXPLORE</span>
+                <h3>Product Categories</h3>
+              </div>
+              <a href="shop.html#products">View All ←</a>
+            </div>
+
+            <div class="mega-grid">
+              <a class="category-card" href="shop.html#products">
+                <img src="images/laptop.png" alt="Laptop">
+                <span>Laptops & Computers</span>
+                <small>View Products</small>
+              </a>
+
+              <a class="category-card" href="shop.html#products">
+                <img src="images/watch.png" alt="Mobile">
+                <span>Mobiles & Tablets</span>
+                <small>View Products</small>
+              </a>
+
+              <a class="category-card" href="shop.html#products">
+                <img src="images/headphone.png" alt="Headphones">
+                <span>Audio & Headphones</span>
+                <small>View Products</small>
+              </a>
+
+              <a class="category-card" href="shop.html#products">
+                <img src="images/speaker.png" alt="Home">
+                <span>Home & Living</span>
+                <small>View Products</small>
+              </a>
+
+              <a class="category-card" href="shop.html#products">
+                <img src="images/adidas-shoes.png" alt="Apparel">
+                <span>Apparel</span>
+                <small>View Products</small>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="nav-link" href="about.html">About Us</a>
+      <a class="nav-link" href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+      <a class="icon-btn account-btn" href="contact.html" aria-label="Account support">♙</a>
+    <div class="cart-icon">
+  🛒
+  <span class="cart-counter">0</span>
+</div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+
+  <div class="search-panel" id="searchPanel">
+    <form action="shop.html#products" method="get">
+      <input type="search" name="q" placeholder="Search for a product...">
+      <button>Search</button>
+    </form>
+  </div>
+
+
+
+  
+  <!-- CART OVERLAY -->
+<div id="cartOverlay" class="cart-overlay"></div>
+
+<!-- CART DRAWER -->
+<aside id="cartDrawer" class="cart-drawer" dir="ltr">
+
+  <div class="cart-header">
+    <div>
+      <h2>Shopping Cart</h2>
+      <span id="cartItemCount">0 products</span>
+    </div>
+
+    <button id="closeCart" class="cart-close" aria-label="Close">
+      ×
+    </button>
+  </div>
+
+  <div id="cartItems" class="cart-items">
+    <!-- Products inserted by JS -->
+  </div>
+
+  
+
+  <div class="cart-footer">
+
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartSubtotal">0 Toman</strong>
+    </div>
+
+    <a class="checkout-btn" href="checkout.html">Proceed to Checkout</a>
+
+    <a class="view-cart-btn" href="shop.html#products">Continue Shopping</a>
+
+  </div>
+
+</aside>
+</header>
+<section class="shop-page" dir="ltr">
+<!-- HERO SLIDER -->
+<section class="hero-slider" aria-label="Shop Banners">
+
+    <div class="hero-track">
+
+        <!-- Slide 1 -->
+        <article class="hero-slide active">
+            <div class="hero-content">
+                <span class="hero-eyebrow">Shop COLLECTION</span>
+
+                <h1>
+                    Better Technology,
+                    <strong>Better Life</strong>
+                </h1>
+
+                <p>
+                    Discover the latest digital products at the best prices
+                    and enjoy a unique shopping experience.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="shop.html#products" class="hero-btn hero-btn-primary">
+                        Explore the Shop
+                    </a>
+
+                    <a href="index.html#discounts" class="hero-btn hero-btn-secondary">
+                        Special Offers
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="images/laptop.png"
+                    alt="Laptop"
+                >
+            </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="hero-slide">
+            <div class="hero-content">
+                <span class="hero-eyebrow">SMART DEVICES</span>
+
+                <h1>
+                    The Smart World
+                    <strong>Is Right Here</strong>
+                </h1>
+
+                <p>
+                    The mobiles, tablets, and smart accessories you need
+                    — all in one place.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="shop.html#products" class="hero-btn hero-btn-primary">
+                        Shop Mobiles
+                    </a>
+
+                    <a href="shop.html#products" class="hero-btn hero-btn-secondary">
+                        View Products
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="images/watch.png"
+                    alt="Mobile"
+                >
+            </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="hero-slide">
+            <div class="hero-content">
+                <span class="hero-eyebrow">SPECIAL OFFER</span>
+
+                <h1>
+                    Special Offers
+                    <strong>Don’t Miss Out</strong>
+                </h1>
+
+                <p>
+                    A selection of featured products at special prices
+                    For a limited time.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="index.html#discounts" class="hero-btn hero-btn-primary">
+                        View Discounts
+                    </a>
+
+                    <a href="shop.html#products" class="hero-btn hero-btn-secondary">
+                        Featured Products
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="images/headphone.png"
+                    alt="Headphones"
+                >
+            </div>
+        </article>
+
+    </div>
+
+    <!-- Navigation -->
+    <button class="hero-arrow hero-next" aria-label="Next slide">
+        ‹
+    </button>
+
+    <button class="hero-arrow hero-prev" aria-label="Previous slide">
+        ›
+    </button>
+
+    <!-- Dots -->
+    <div class="hero-dots"></div>
+
+</section>
+<section class="discount-section" id="discounts">
+
+    <div class="section-header">
+        <div>
+            <span class="section-eyebrow">SPECIAL OFFERS</span>
+            <h2>Special Discounts</h2>
+        </div>
+
+        <a href="shop.html">
+            View All
+        </a>
+    </div>
+
+
+    <div class="discount-container">
+
+<a href="shop.html">
+        <article class="discount-card">
+
+            <div class="discount-image">
+                <img src="images/watch.png"
+                     alt="mobile">
+
+                <span class="discount-badge">
+                    30% Off
+                </span>
+            </div>
+
+            <h3>
+                New Smartphone
+            </h3>
+
+            
+
+        </article>
+
+</a>
+<a href="shop.html">
+        <article class="discount-card">
+
+            <div class="discount-image">
+                <img src="images/laptop.png"
+                alt="laptop">
+
+                <span class="discount-badge">
+                    25% Off
+                </span>
+            </div>
+
+            <h3>
+                Professional Laptop
+            </h3>
+
+           
+
+        </article>
+</a>
+<a href="shop.html">
+
+        <!-- duplicate cards -->
+        <article class="discount-card">
+            <div class="discount-image">
+                <img src="images/headphone.png">
+                <span class="discount-badge">20%</span>
+            </div>
+            <h3>Wireless Headphones</h3>
+           
+        </article>
+</a>
+
+<a href="shop.html">
+        <article class="discount-card">
+            <div class="discount-image">
+                <img src="images/adidas-shoes.png">
+                <span class="discount-badge">40%</span>
+            </div>
+            <h3>Featured Apparel</h3>
+           
+        </article>
+</a>
+
+<a href="shop.html">
+
+        <article class="discount-card">
+            <div class="discount-image">
+                <img src="images/speaker.png">
+                <span class="discount-badge">15%</span>
+            </div>
+            <h3>Home Product</h3>
+           
+        </article>
+</a>
+<a href="shop.html">
+
+        <article class="discount-card">
+            <div class="discount-image">
+                <img src="images/watch.png">
+                <span class="discount-badge">35%</span>
+            </div>
+            <h3>Accessories</h3>
+           
+        </article>
+
+</a>
+    </div>
+
+</section>
+<section class="promo-section">
+
+    <div class="section-header">
+        <div>
+            <span class="section-eyebrow">Shop PROMOTIONS</span>
+            <h2>Special Offers</h2>
+        </div>
+    </div>
+
+    <div class="promo-container">
+
+        <article class="promo-banner promo-banner-1">
+            <div class="promo-content">
+                <span>SMART TECHNOLOGY</span>
+                <h3>Technology<br>For a Better Life</h3>
+                <p>Selected Smart Products</p>
+                <a href="shop.html#products">View Products</a>
+            </div>
+
+            <img src="images/laptop.png"
+                 alt="Technology Products">
+        </article>
+
+
+        <article class="promo-banner promo-banner-2">
+            <div class="promo-content">
+                <span>LIMITED OFFER</span>
+                <h3>Discounts<br>Exceptional</h3>
+                <p>Limited-Time Offer</p>
+                <a href="index.html#discounts">View Discounts</a>
+            </div>
+
+            <img src="images/bag.png"
+                 alt="Special Offer">
+        </article>
+
+
+        <article class="promo-banner promo-banner-3">
+            <div class="promo-content">
+                <span>Shop COLLECTION</span>
+                <h3>Your New<br>Selections</h3>
+                <p>Featured Shop Products</p>
+                <a href="shop.html#products">Discover</a>
+            </div>
+
+            <img src="images/watch.png"
+                 alt="New Collection">
+        </article>
+
+    </div>
+
+</section>
+<section class="testimonial-section">
+
+    <div class="section-header">
+        <div>
+            <span class="section-eyebrow">CUSTOMER STORIES</span>
+            <h2>What Our Customers Say</h2>
+        </div>
+    </div>
+
+    <div class="testimonial-container">
+
+        <article class="testimonial-card">
+            <div class="testimonial-top">
+                <div class="testimonial-avatar">M</div>
+                <div>
+                    <h3>Mohammad Rezaei</h3>
+                    <span>Verified Buyer</span>
+                </div>
+            </div>
+
+            <div class="testimonial-stars">★★★★★</div>
+
+            <p>
+                I had a great shopping experience. My order was shipped quickly
+                and the product quality matched the description exactly.
+            </p>
+        </article>
+
+
+        <article class="testimonial-card">
+            <div class="testimonial-top">
+                <div class="testimonial-avatar">S</div>
+                <div>
+                    <h3>Sara Ahmadi</h3>
+                    <span>Verified Buyer</span>
+                </div>
+            </div>
+
+            <div class="testimonial-stars">★★★★★</div>
+
+            <p>
+                The website design is excellent, and finding products was easy.
+                Customer support also responded quickly and professionally.
+            </p>
+        </article>
+
+
+        <article class="testimonial-card">
+            <div class="testimonial-top">
+                <div class="testimonial-avatar">A</div>
+                <div>
+                    <h3>Ali Karimi</h3>
+                    <span>Verified Buyer</span>
+                </div>
+            </div>
+
+            <div class="testimonial-stars">★★★★★</div>
+
+            <p>
+                Great prices, fast shipping, and excellent packaging.
+                I will definitely choose Shop again for future purchases.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+
+            <div class="footer-logo">
+                Shop
+            </div>
+
+            <p>
+                A unique online shopping experience;
+                a smart choice for modern living.
+            </p>
+
+            <div class="footer-socials">
+                <a href="contact.html" aria-label="Contact us about Instagram">◎</a>
+                <a href="contact.html" aria-label="Contact us on Telegram">◈</a>
+                <a href="contact.html" aria-label="Contact us on Facebook">f</a>
+                <a href="contact.html" aria-label="Contact us on X">𝕏</a>
+            </div>
+
+        </div>
+
+
+        <!-- Categories -->
+        <div class="footer-column">
+
+            <h3>Categories</h3>
+
+            <a href="shop.html#products">Laptops & Computers</a>
+            <a href="shop.html#products">Mobiles & Tablets</a>
+            <a href="shop.html#products">Audio & Headphones</a>
+            <a href="shop.html#products">Home & Living</a>
+            <a href="shop.html#products">Apparel</a>
+
+        </div>
+
+
+        <!-- Customer -->
+        <div class="footer-column">
+
+            <h3>Customer Service</h3>
+
+            <a href="checkout.html">Track Order</a>
+            <a href="contact.html">Buying Guide</a>
+            <a href="contact.html">Shipping Methods</a>
+            <a href="contact.html">Returns</a>
+            <a href="contact.html">FAQs</a>
+
+        </div>
+
+
+        <!-- Company -->
+        <div class="footer-column">
+
+            <h3>About Shop</h3>
+
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="about.html">Careers</a>
+            <a href="about.html">Blog</a>
+            <a href="about.html">Terms & Conditions</a>
+
+        </div>
+
+
+        <!-- Contact -->
+        <div class="footer-column footer-contact">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                📍 Valiasr Street, Tehran
+            </p>
+
+            <p>
+                ✉ support@Shop.ir
+            </p>
+
+            <p>
+                Saturday to Thursday
+                <br>
+                9:00 AM – 6:00 PM
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Newsletter -->
+
+    <div class="footer-newsletter">
+
+        <div>
+            <h3>Join the Shop Community</h3>
+
+            <p>
+                Get updates on discounts and special offers.
+            </p>
+        </div>
+
+        <form class="newsletter-form">
+              
+
+            <input
+                type="email"
+                placeholder="Your email"
+                aria-label="Email"
+            >
+<button type="submit">
+                Subscribe
+            </button>
+        
+
+        </form>
+
+    </div>
+
+
+    <!-- Trust -->
+
+    <div class="footer-trust">
+
+        <div class="trust-item">
+            <strong>✓</strong>
+            Secure Payment
+        </div>
+
+        <div class="trust-item">
+            <strong>✓</strong>
+            Authenticity Guarantee
+        </div>
+
+        <div class="trust-item">
+            <strong>✓</strong>
+            Express Shipping
+        </div>
+
+        <div class="trust-item">
+            <strong>✓</strong>
+            Customer Support
+        </div>
+
+    </div>
+
+
+    <!-- Bottom -->
+
+    <div class="footer-bottom">
+
+        <span>
+            © 1405 Shop — All rights reserved.
+        </span>
+
+        <div>
+            <a href="about.html">Privacy Policy</a>
+            <a href="about.html">Terms of Use</a>
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="script-shop.js"></script>
+</body>
+</html>

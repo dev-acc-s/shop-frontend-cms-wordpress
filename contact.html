@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SHOPPERS | Contact Us</title>
+<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+<header class="site-header">
+  <div class="nav-container">
+    <a class="logo" href="index.html" aria-label="SHOPPERS home">SHOPPERS</a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="shop.html">Shop</a>
+
+      <div class="nav-mega-wrap">
+        <button class="nav-link mega-trigger" type="button" aria-expanded="false">
+          Categories <span>⌄</span>
+        </button>
+
+        <div class="mega-menu">
+          <div class="mega-inner">
+            <div class="mega-heading">
+              <div>
+                <span class="eyebrow">EXPLORE</span>
+                <h3>Product Categories</h3>
+              </div>
+              <a href="shop.html#products">View All ←</a>
+            </div>
+
+            <div class="mega-grid">
+              <a class="category-card" href="shop.html#products">
+                <img src="images/laptop.png" alt="Laptop">
+                <span>Laptops & Computers</span>
+                <small>View Products</small>
+              </a>
+
+              <a class="category-card" href="shop.html#products">
+                <img src="images/watch.png" alt="Mobile">
+                <span>Mobiles & Tablets</span>
+                <small>View Products</small>
+              </a>
+
+              <a class="category-card" href="shop.html#products">
+                <img src="images/headphone.png" alt="Headphones">
+                <span>Audio & Headphones</span>
+                <small>View Products</small>
+              </a>
+
+              <a class="category-card" href="shop.html#products">
+                <img src="images/speaker.png" alt="Home">
+                <span>Home & Living</span>
+                <small>View Products</small>
+              </a>
+
+              <a class="category-card" href="shop.html#products">
+                <img src="images/adidas-shoes.png" alt="Apparel">
+                <span>Apparel</span>
+                <small>View Products</small>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="nav-link" href="about.html">About Us</a>
+      <a class="nav-link active" href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+      <a class="icon-btn account-btn" href="contact.html" aria-label="Account support">♙</a>
+    <div class="cart-icon">
+  🛒
+  <span class="cart-counter">0</span>
+</div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+
+  <div class="search-panel" id="searchPanel">
+    <form action="shop.html#products" method="get">
+      <input type="search" name="q" placeholder="Search for a product...">
+      <button>Search</button>
+    </form>
+  </div>
+
+
+
+  
+  <!-- CART OVERLAY -->
+<div id="cartOverlay" class="cart-overlay"></div>
+
+<!-- CART DRAWER -->
+<aside id="cartDrawer" class="cart-drawer" dir="ltr">
+
+  <div class="cart-header">
+    <div>
+      <h2>Shopping Cart</h2>
+      <span id="cartItemCount">0 products</span>
+    </div>
+
+    <button id="closeCart" class="cart-close" aria-label="Close">
+      ×
+    </button>
+  </div>
+
+  <div id="cartItems" class="cart-items">
+    <!-- Products inserted by JS -->
+  </div>
+
+  
+
+  <div class="cart-footer">
+
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartSubtotal">0 Toman</strong>
+    </div>
+
+    <a class="checkout-btn" href="checkout.html">Proceed to Checkout</a>
+
+    <a class="view-cart-btn" href="shop.html#products">Continue Shopping</a>
+
+  </div>
+
+</aside>
+</header>
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="contact-hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    WE ARE HERE FOR YOU
+                </span>
+
+                <h1>
+                    Let’s
+                    <span>Talk.</span>
+                </h1>
+
+                <p>
+                    Have a question, suggestion, or issue?
+                    The SHOPPERS team is ready to help you as quickly
+                    as possible.
+                </p>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="visual-ring ring-one"></div>
+                <div class="visual-ring ring-two"></div>
+
+                <div class="visual-center">
+                    <span>SHOPPERS</span>
+                    <strong>CONTACT</strong>
+                </div>
+
+                <div class="visual-dot dot-one"></div>
+                <div class="visual-dot dot-two"></div>
+                <div class="visual-dot dot-three"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTACT METHODS
+        ========================== -->
+
+        <section class="contact-methods">
+
+            <article class="contact-card">
+
+                <div class="contact-icon">
+                    ☎
+                </div>
+
+              
+
+                <p>
+                    Saturday to Thursday
+                    <br>
+                    9:00 AM – 6:00 PM
+                </p>
+
+                <a href="tel:02112345678">
+                    Call Us
+                    <span>←</span>
+                </a>
+
+            </article>
+
+
+            <article class="contact-card featured">
+
+                <div class="contact-icon">
+                    ✉
+                </div>
+
+                <span class="card-label">
+                    Email
+                </span>
+
+                <h2>
+                    support@SHOPPERS.ir
+                </h2>
+
+                <p>
+                    Usually within 24 hours
+                    We Respond.
+                </p>
+
+                <a href="mailto:support@SHOPPERS.ir">
+                    Send Email
+                    <span>←</span>
+                </a>
+
+            </article>
+
+
+            <article class="contact-card">
+
+                <div class="contact-icon">
+                    ◉
+                </div>
+
+                <span class="card-label">
+                    SHOPPERS Office
+                </span>
+
+                <h2>
+                    Tehran
+                </h2>
+
+                <p>
+                    Valiasr Street
+                    <br>
+                    City Center
+                </p>
+
+                <a href="#location">
+                    View Location
+                    <span>←</span>
+                </a>
+
+            </article>
+
+        </section>
+
+
+        <!-- =========================
+             FORM SECTION
+        ========================== -->
+
+        <section class="contact-section">
+
+            <div class="form-wrapper">
+
+                <span class="eyebrow">
+                    SEND A MESSAGE
+                </span>
+
+                <h2>
+                    Your Message
+                    <span>Send It.</span>
+                </h2>
+
+                <form id="contactForm">
+
+                    <div class="form-row">
+
+                        <label>
+                            Full Name
+
+                            <input
+                                id="name"
+                                type="text"
+                                placeholder="Your Name"
+                                required>
+                        </label>
+
+
+                        <label>
+                            Email
+
+                            <input
+                                id="email"
+                                type="email"
+                                placeholder="example@email.com"
+                                required>
+                        </label>
+
+                    </div>
+
+
+                    <label>
+                        Subject
+
+                        <select id="subject">
+
+                            <option value="">
+                                Select a Subject
+                            </option>
+
+                            <option value="order">
+                                Track Order
+                            </option>
+
+                            <option value="product">
+                                Product Inquiry
+                            </option>
+
+                            <option value="payment">
+                                Payment
+                            </option>
+
+                            <option value="shipping">
+                                Shipping
+                            </option>
+
+                            <option value="feedback">
+                                Suggestions & Feedback
+                            </option>
+
+                            <option value="other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </label>
+
+
+                    <label>
+                        Message
+
+                        <textarea
+                            id="message"
+                            rows="6"
+                            placeholder="Write your message..."
+                            required></textarea>
+                    </label>
+
+
+                    <button type="submit">
+
+                        Send Message
+
+                        <span>←</span>
+
+                    </button>
+
+
+                    <div
+                        id="formMessage"
+                        class="form-message">
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- =========================
+                 SIDE INFORMATION
+            ========================== -->
+
+            <aside class="contact-info">
+
+                <div class="info-block">
+
+                    <span class="info-number">
+                        01
+                    </span>
+
+                    <h3>
+                        Quick Support
+                    </h3>
+
+                    <p>
+                        For questions about orders,
+                        payments, shipping, and products,
+                        feel free to contact us.
+                    </p>
+
+                </div>
+
+
+                <div class="info-block">
+
+                    <span class="info-number">
+                        02
+                    </span>
+
+                    <h3>
+                        Your Feedback Matters
+                    </h3>
+
+                    <p>
+                        If you have an idea for improvement
+                        If you have an idea for improving SHOPPERS, we would be happy
+                        to hear it.
+                    </p>
+
+                </div>
+
+
+                <div class="info-block">
+
+                    <span class="info-number">
+                        03
+                    </span>
+
+                    <h3>
+                        Social Media
+                    </h3>
+
+                    <div class="social-links">
+
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+
+                        <a href="https://telegram.org/" target="_blank" rel="noopener noreferrer">Telegram</a>
+
+                        <a href="https://x.com/" target="_blank" rel="noopener noreferrer">X</a>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+
+        <!-- =========================
+             LOCATION
+        ========================== -->
+
+        <section
+            class="location-section"
+            id="location">
+
+            <div class="location-content">
+
+                <span class="eyebrow">
+                    SHOPPERS LOCATION
+                </span>
+
+                <h2>
+                    Tehran, 
+                    <span>Valiasr</span>
+                </h2>
+
+                <p>
+                    The SHOPPERS office is located in central Tehran.
+                    In the live version of the website, you can add an
+                    interactive map in this section.
+                </p>
+
+                <button type="button">
+                    Get Directions
+                    <span>←</span>
+                </button>
+
+            </div>
+
+
+            <div class="map-visual">
+
+                <div class="map-grid"></div>
+
+                <div class="map-road road-one"></div>
+                <div class="map-road road-two"></div>
+                <div class="map-road road-three"></div>
+
+                <div class="map-pin">
+
+                    <span>●</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+
+            <div class="footer-logo">
+                SHOPPERS
+            </div>
+
+            <p>
+                A unique online shopping experience;
+                a smart choice for modern living.
+            </p>
+
+            <div class="footer-socials">
+                <a href="contact.html" aria-label="Contact us about Instagram">◎</a>
+                <a href="contact.html" aria-label="Contact us on Telegram">◈</a>
+                <a href="contact.html" aria-label="Contact us on Facebook">f</a>
+                <a href="contact.html" aria-label="Contact us on X">𝕏</a>
+            </div>
+
+        </div>
+
+
+        <!-- Categories -->
+        <div class="footer-column">
+
+            <h3>Categories</h3>
+
+            <a href="shop.html#products">Laptops & Computers</a>
+            <a href="shop.html#products">Mobiles & Tablets</a>
+            <a href="shop.html#products">Audio & Headphones</a>
+            <a href="shop.html#products">Home & Living</a>
+            <a href="shop.html#products">Apparel</a>
+
+        </div>
+
+
+        <!-- Customer -->
+        <div class="footer-column">
+
+            <h3>Customer Service</h3>
+
+            <a href="checkout.html">Track Order</a>
+            <a href="contact.html">Buying Guide</a>
+            <a href="contact.html">Shipping Methods</a>
+            <a href="contact.html">Returns</a>
+            <a href="contact.html">FAQs</a>
+
+        </div>
+
+
+        <!-- Company -->
+        <div class="footer-column">
+
+            <h3>About SHOPPERS</h3>
+
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="about.html">Careers</a>
+            <a href="about.html">Blog</a>
+            <a href="about.html">Terms & Conditions</a>
+
+        </div>
+
+
+        <!-- Contact -->
+        <div class="footer-column footer-contact">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                📍 Valiasr Street, Tehran
+            </p>
+
+            <p>
+                ✉ support@SHOPPERS.ir
+            </p>
+
+            <p>
+                Saturday to Thursday
+                <br>
+                9:00 AM – 6:00 PM
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Newsletter -->
+
+    <div class="footer-newsletter">
+
+        <div>
+            <h3>Join the SHOPPERS Community</h3>
+
+            <p>
+                Get updates on discounts and special offers.
+            </p>
+        </div>
+
+          <form class="newsletter-form">
+               <input
+                type="email"
+                placeholder="Your email"
+                aria-label="Email"
+            >
+              <button type="submit">
+                Subscribe
+            </button>
+
+         
+
+        
+
+        </form>
+
+    </div>
+
+
+    <!-- Trust -->
+
+    <div class="footer-trust">
+
+        <div class="trust-item">
+            <strong>✓</strong>
+            Secure Payment
+        </div>
+
+        <div class="trust-item">
+            <strong>✓</strong>
+            Authenticity Guarantee
+        </div>
+
+        <div class="trust-item">
+            <strong>✓</strong>
+            Express Shipping
+        </div>
+
+        <div class="trust-item">
+            <strong>✓</strong>
+            Customer Support
+        </div>
+
+    </div>
+
+
+    <!-- Bottom -->
+
+    <div class="footer-bottom">
+
+        <span>
+            © 1405 SHOPPERS — All rights reserved.
+        </span>
+
+        <div>
+            <a href="about.html">Privacy Policy</a>
+            <a href="about.html">Terms of Use</a>
+        </div>
+
+    </div>
+
+</footer>
+
+
+    <!-- =========================
+         MOCK FORM FUNCTIONALITY
+    ========================== -->
+
+    <script>
+
+        const contactForm =
+            document.getElementById("contactForm");
+
+        const formMessage =
+            document.getElementById("formMessage");
+
+
+        contactForm.addEventListener(
+            "submit",
+            function (event) {
+
+                event.preventDefault();
+
+
+                const name =
+                    document
+                        .getElementById("name")
+                        .value
+                        .trim();
+
+                const email =
+                    document
+                        .getElementById("email")
+                        .value
+                        .trim();
+
+                const subject =
+                    document
+                        .getElementById("subject")
+                        .value;
+
+                const message =
+                    document
+                        .getElementById("message")
+                        .value
+                        .trim();
+
+
+                if (!name || !email || !message) {
+
+                    formMessage.textContent =
+                        "Please complete all required fields.";
+
+                    formMessage.className =
+                        "form-message error";
+
+                    return;
+                }
+
+
+                /*
+                 * Mock database
+                 * ----------------
+                 * Messages are stored inside
+                 * browser localStorage.
+                 */
+
+                const messages =
+                    JSON.parse(
+                        localStorage.getItem(
+                            "SHOPPERSContactMessages"
+                        ) || "[]"
+                    );
+
+
+                messages.push({
+
+                    name: name,
+
+                    email: email,
+
+                    subject: subject,
+
+                    message: message,
+
+                    date:
+                        new Date().toISOString()
+
+                });
+
+
+                localStorage.setItem(
+                    "SHOPPERSContactMessages",
+                    JSON.stringify(messages)
+                );
+
+
+                formMessage.textContent =
+                    "Your message has been sent successfully.";
+
+                formMessage.className =
+                    "form-message success";
+
+
+                contactForm.reset();
+
+            }
+        );
+
+    </script>
+    <script src="script-shop.js"></script>
+
+</body>
+
+</html>

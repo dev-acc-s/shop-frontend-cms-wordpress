@@ -1,0 +1,613 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SHOPPERS | About Us</title>
+
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="style.css">
+
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+<header class="site-header">
+  <div class="nav-container">
+    <a class="logo" href="index.html" aria-label="SHOPPERS home">SHOPPERS</a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="shop.html">Shop</a>
+
+      <div class="nav-mega-wrap">
+        <button class="nav-link mega-trigger" type="button" aria-expanded="false">
+          Categories <span>⌄</span>
+        </button>
+
+        <div class="mega-menu">
+          <div class="mega-inner">
+            <div class="mega-heading">
+              <div>
+                <span class="eyebrow">EXPLORE</span>
+                <h3>Product Categories</h3>
+              </div>
+              <a href="shop.html#products">View All ←</a>
+            </div>
+
+            <div class="mega-grid">
+              <a class="category-card" href="shop.html#products">
+                <img src="images/laptop.png" alt="Laptop">
+                <span>Laptops & Computers</span>
+                <small>View Products</small>
+              </a>
+
+              <a class="category-card" href="shop.html#products">
+                <img src="images/watch.png" alt="Mobile">
+                <span>Mobiles & Tablets</span>
+                <small>View Products</small>
+              </a>
+
+              <a class="category-card" href="shop.html#products">
+                <img src="images/headphone.png" alt="Headphones">
+                <span>Audio & Headphones</span>
+                <small>View Products</small>
+              </a>
+
+              <a class="category-card" href="shop.html#products">
+                <img src="images/speaker.png" alt="Home">
+                <span>Home & Living</span>
+                <small>View Products</small>
+              </a>
+
+              <a class="category-card" href="shop.html#products">
+                <img src="images/adidas-shoes.png" alt="Apparel">
+                <span>Apparel</span>
+                <small>View Products</small>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="nav-link active" href="about.html">About Us</a>
+      <a class="nav-link" href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+      <a class="icon-btn account-btn" href="contact.html" aria-label="Account support">♙</a>
+    <div class="cart-icon">
+  🛒
+  <span class="cart-counter">0</span>
+</div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+
+  <div class="search-panel" id="searchPanel">
+    <form action="shop.html#products" method="get">
+      <input type="search" name="q" placeholder="Search for a product...">
+      <button>Search</button>
+    </form>
+  </div>
+
+
+
+  
+  <!-- CART OVERLAY -->
+<div id="cartOverlay" class="cart-overlay"></div>
+
+<!-- CART DRAWER -->
+<aside id="cartDrawer" class="cart-drawer" dir="ltr">
+
+  <div class="cart-header">
+    <div>
+      <h2>Shopping Cart</h2>
+      <span id="cartItemCount">0 products</span>
+    </div>
+
+    <button id="closeCart" class="cart-close" aria-label="Close">
+      ×
+    </button>
+  </div>
+
+  <div id="cartItems" class="cart-items">
+    <!-- Products inserted by JS -->
+  </div>
+
+  
+
+  <div class="cart-footer">
+
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartSubtotal">0 Toman</strong>
+    </div>
+
+    <a class="checkout-btn" href="checkout.html">Proceed to Checkout</a>
+
+    <a class="view-cart-btn" href="shop.html#products">Continue Shopping</a>
+
+  </div>
+
+</aside>
+</header>
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <main>
+
+        <section class="about-hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    MORE THAN A STORE
+                </span>
+
+                <h1>
+                    We Don’t Just Sell Products
+                    <br>
+                    
+                    <strong>We Create Experiences.</strong>
+                </h1>
+
+                <p>
+                    SHOPPERS SHOPPERS was created to provide a simple, beautiful,
+                    and trustworthy online shopping experience.
+                </p>
+
+                <a href="shop.html" class="hero-button">
+                    Explore Products
+                    <span>←</span>
+                </a>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="visual-circle circle-one"></div>
+                <div class="visual-circle circle-two"></div>
+
+                <div class="visual-card main-card">
+
+                    <div class="mini-logo">
+                        SHOPPERS
+                    </div>
+
+                    <div class="visual-icon">
+                        ✦
+                    </div>
+
+                    <strong>
+                        Simple
+                        <br>
+                       Smart
+                        <br>
+                       Modern
+                    </strong>
+
+                </div>
+
+                <div class="floating-card floating-one">
+                    ✓ Quality
+                </div>
+
+                <div class="floating-card floating-two">
+                    ✦ Smart Selection
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             STORY
+        ========================== -->
+
+        <section class="story-section">
+
+            <div class="section-label">
+                <span>01</span>
+                Our Story
+            </div>
+
+            <div class="story-grid">
+
+                <div>
+
+                    <h2>
+                        From a Simple Idea
+                        <br>
+                        to a Different Experience
+                    </h2>
+
+                </div>
+
+                <div class="story-text">
+
+                    <p>
+                        We believe online shopping should not be complicated.
+                        Customers should be able to find the product they want
+                        quickly, receive accurate information, and
+                        shop with confidence.
+                    </p>
+
+                    <p>
+                        SHOPPERS SHOPPERS was built to create exactly this experience:
+                        a combination of modern design, carefully selected products,
+                        and services that put the customer first.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             VALUES
+        ========================== -->
+
+        <section class="values-section">
+
+            <div class="section-intro">
+
+                <span class="eyebrow">
+                    WHAT WE BELIEVE
+                </span>
+
+                <h2>
+                    The Values That
+                    <span>Matter</span>
+                </h2>
+
+            </div>
+
+
+            <div class="values-grid">
+
+                <article class="value-card">
+
+                    <div class="value-number">
+                        01
+                    </div>
+
+                    <div class="value-icon">
+                        ◇
+                    </div>
+
+                    <h3>
+                        Quality
+                    </h3>
+
+                    <p>
+                        We select products that
+                        deliver real value to our customers.
+                    </p>
+
+                </article>
+
+
+                <article class="value-card featured">
+
+                    <div class="value-number">
+                        02
+                    </div>
+
+                    <div class="value-icon">
+                        ✦
+                    </div>
+
+                    <h3>
+                        Simplicity
+                    </h3>
+
+                    <p>
+                        The shopping experience should be simple, fast,
+                        and free of unnecessary complications.
+                    </p>
+
+                </article>
+
+
+                <article class="value-card">
+
+                    <div class="value-number">
+                        03
+                    </div>
+
+                    <div class="value-icon">
+                        ♢
+                    </div>
+
+                    <h3>
+                        Trust
+                    </h3>
+
+                    <p>
+                        Transparency and respect for customers are the foundation of
+                        all our interactions.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             NUMBERS
+        ========================== -->
+
+        <section class="numbers-section">
+
+            <div class="number-item">
+
+                <strong>
+                    +10K
+                </strong>
+
+                <span>
+                    Customers
+                </span>
+
+            </div>
+
+
+            <div class="number-item">
+
+                <strong>
+                    +500
+                </strong>
+
+                <span>
+                    Products
+                </span>
+
+            </div>
+
+
+            <div class="number-item">
+
+                <strong>
+                    98%
+                </strong>
+
+                <span>
+                    Customer Satisfaction
+                </span>
+
+            </div>
+
+
+            <div class="number-item">
+
+                <strong>
+                    24/7
+                </strong>
+
+                <span>
+                    Here for You
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CTA
+        ========================== -->
+
+        <section class="about-cta">
+
+            <span>
+                READY TO EXPLORE?
+            </span>
+
+            <h2>
+                Great Things
+                <br>
+                Are Waiting for You.
+            </h2>
+
+            <a href="shop.html">
+                Visit the Shop
+                <span>←</span>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+
+            <div class="footer-logo">
+                SHOPPERS
+            </div>
+
+            <p>
+                A unique online shopping experience;
+                a smart choice for modern living.
+            </p>
+
+            <div class="footer-socials">
+                <a href="contact.html" aria-label="Contact us about Instagram">◎</a>
+                <a href="contact.html" aria-label="Contact us on Telegram">◈</a>
+                <a href="contact.html" aria-label="Contact us on Facebook">f</a>
+                <a href="contact.html" aria-label="Contact us on X">𝕏</a>
+            </div>
+
+        </div>
+
+
+        <!-- Categories -->
+        <div class="footer-column">
+
+            <h3>Categories</h3>
+
+            <a href="shop.html#products">Laptops & Computers</a>
+            <a href="shop.html#products">Mobiles & Tablets</a>
+            <a href="shop.html#products">Audio & Headphones</a>
+            <a href="shop.html#products">Home & Living</a>
+            <a href="shop.html#products">Apparel</a>
+
+        </div>
+
+
+        <!-- Customer -->
+        <div class="footer-column">
+
+            <h3>Customer Service</h3>
+
+            <a href="checkout.html">Track Order</a>
+            <a href="contact.html">Buying Guide</a>
+            <a href="contact.html">Shipping Methods</a>
+            <a href="contact.html">Returns</a>
+            <a href="contact.html">FAQs</a>
+
+        </div>
+
+
+        <!-- Company -->
+        <div class="footer-column">
+
+            <h3>About SHOPPERS</h3>
+
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="about.html">Careers</a>
+            <a href="about.html">Blog</a>
+            <a href="about.html">Terms & Conditions</a>
+
+        </div>
+
+
+        <!-- Contact -->
+        <div class="footer-column footer-contact">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                📍 Valiasr Street, Tehran
+            </p>
+
+            <p>
+                ✉ support@SHOPPERS.ir
+            </p>
+
+            <p>
+                Saturday to Thursday
+                <br>
+                9:00 AM – 6:00 PM
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Newsletter -->
+
+    <div class="footer-newsletter">
+
+        <div>
+            <h3>Join the SHOPPERS Community</h3>
+
+            <p>
+                Get updates on discounts and special offers.
+            </p>
+        </div>
+
+        <form class="newsletter-form">
+                    <input
+                type="email"
+                placeholder="Your email"
+                aria-label="Email"
+            >
+            <button type="submit">
+                Subscribe
+            </button>
+
+        
+
+        </form>
+
+    </div>
+
+
+    <!-- Trust -->
+
+    <div class="footer-trust">
+
+        <div class="trust-item">
+            <strong>✓</strong>
+            Secure Payment
+        </div>
+
+        <div class="trust-item">
+            <strong>✓</strong>
+            Authenticity Guarantee
+        </div>
+
+        <div class="trust-item">
+            <strong>✓</strong>
+            Express Shipping
+        </div>
+
+        <div class="trust-item">
+            <strong>✓</strong>
+            Customer Support
+        </div>
+
+    </div>
+
+
+    <!-- Bottom -->
+
+    <div class="footer-bottom">
+
+        <span>
+            © 1405 SHOPPERS — All rights reserved.
+        </span>
+
+        <div>
+            <a href="about.html">Privacy Policy</a>
+            <a href="about.html">Terms of Use</a>
+        </div>
+
+    </div>
+
+</footer>
+<script src="script-shop.js"></script>
+</body>
+</html>
