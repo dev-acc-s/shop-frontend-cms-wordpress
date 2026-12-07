@@ -19,6 +19,16 @@ A modern, responsive frontend built with HTML5, CSS3, and JavaScript, designed f
 - JavaScript
 - WordPress (planned CMS integration)
 
+<table>
+  <tr>
+    <td><img src="images/image-001.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="images/image-002.png" width="70%"></td>
+    <td><img src="images/image-003.png" width="30%"></td>
+  </tr>
+</table>
+
 ## WordPress Compatibility
 
 The project is designed to support future integration with WordPress through:
