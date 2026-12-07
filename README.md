@@ -21,11 +21,11 @@ A modern, responsive frontend built with HTML5, CSS3, and JavaScript, designed f
 
 <table>
   <tr>
-    <td><img src="images/image-001.png" width="100%"></td>
+    <td><img src="demo-files/image-001.png" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="images/image-002.png" width="70%"></td>
-    <td><img src="images/image-003.png" width="30%"></td>
+    <td><img src="demo-files/image-002.png" width="70%"></td>
+    <td><img src="demo-files/image-003.png" width="30%"></td>
   </tr>
 </table>
 
