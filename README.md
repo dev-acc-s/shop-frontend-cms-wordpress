@@ -50,4 +50,3 @@ Open \`index.html\` in your browser or use a local development server .
 ## License
 
 MIT
-EOF
